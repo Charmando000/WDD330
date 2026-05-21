@@ -8,23 +8,26 @@ export default defineConfig({
     outDir: "../dist",
     rollupOptions: {
       input: {
+
         main: resolve(__dirname, "src/index.html"),
+
         cart: resolve(__dirname, "src/cart/index.html"),
-        checkout: resolve(__dirname, "src/checkout/index.html"),
-        product1: resolve(
+
+        checkout: resolve(
           __dirname,
-          "src/product_pages/cedar-ridge-rimrock-2.html",
+          "src/checkout/index.html"
         ),
-        product2: resolve(__dirname, "src/product_pages/marmot-ajax-3.html"),
-        product3: resolve(
+
+        products: resolve(
           __dirname,
-          "src/product_pages/northface-alpine-3.html",
+          "src/product_listing/index.html"
         ),
-        product4: resolve(
+
+        productDetail: resolve(
           __dirname,
-          "src/product_pages/northface-talus-4.html",
-        ),
-      },
+          "src/product_pages/index.html"
+        )
+      }
     },
   },
 });
